@@ -127,9 +127,9 @@ export default function Navbar() {
             ))}
           </div>
 
-          {/*
-          Uncomment below if you want the "Get Started" options.
-          <div className="flex items-center gap-4 ml-6" ref={dropdownRef}>
+          
+          {/* Uncomment below if you want the "Get Started" options. */}
+          {/* <div className="flex items-center gap-4 ml-6" ref={dropdownRef}>
             <div className="relative">
               <motion.button
                 whileHover={{ scale: 1.05 }}
@@ -171,8 +171,8 @@ export default function Navbar() {
                 )}
               </AnimatePresence>
             </div>
-          </div>
-          */}
+          </div> */}
+         
         </div>
 
         {/* Mobile Menu Button */}
@@ -228,22 +228,6 @@ export default function Navbar() {
                   ))}
                 </div>
               ))}
-              <div className="px-4 pt-4 border-t-[0.5px] border-blue-950 space-y-2">
-                <Link
-                  href="/register-hospital"
-                  className="block w-full text-center py-2 bg-gradient-to-r from-blue-600 to-cyan-500 text-white rounded-lg hover:shadow-md transition-shadow"
-                  onClick={() => setIsOpen(false)}
-                >
-                  Register Hospital
-                </Link>
-                <Link
-                  href="/patient-login"
-                  className="block w-full text-center py-2 bg-white/80 text-gray-800 hover:bg-white rounded-lg transition-colors"
-                  onClick={() => setIsOpen(false)}
-                >
-                  Patient Login
-                </Link>
-              </div>
             </div>
           </motion.div>
         )}
