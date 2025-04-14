@@ -14,19 +14,19 @@ export default function Navbar() {
   const dropdownRef = useRef<HTMLDivElement>(null);
 
   const links = [
-    { name: 'Dashboard', href: '/patient/dashboard' },
+    { name: 'Dashboard', href: '/auth/patient/login' },
     { 
       name: 'Features', 
       href: '#features',
       subLinks: [
-        { name: 'Bed Tracking', href: '/services' },
-        { name: 'Doctor Search', href: '/services' },
+        { name: 'HealthCare Providers', href: '/hospital' },
+        { name: 'AI Chatbot', href: '/drbera' },
         { name: 'Emergency Services', href: '/services' },
       ]
     },
     { name: 'Hospitals', href: '/hospital' },
-    { name: 'About', href: '/about' },
-    { name: 'Contact', href: '/contact' },
+    { name: 'About', href: '/hospital' },
+    { name: 'Contact', href: '/hospital' },
   ];
 
   useEffect(() => {
@@ -61,12 +61,12 @@ export default function Navbar() {
       <div className="flex items-center justify-between h-16 lg:h-20">
         {/* Logo */}
        {/* Logo */}
-       <Link href="/" className="flex items-center gap-2">
+       <div  className="flex items-center gap-2">
           <Image src="/medicare-logo-final.svg" alt="Medicare+" width={50} height={50} className="rounded-full" />
           <span className="text-xl font-bold text-gray-900 drop-shadow-md">
             Medicare+
           </span>
-        </Link>
+        </div>
 
         {/* Desktop Navigation */}
         <div className="hidden lg:flex items-center gap-8">
