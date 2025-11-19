@@ -19,7 +19,7 @@ export const authOptions = {
         try {
           if (!credentials?.email || !credentials?.password || !credentials?.licenseNumber) {
             throw new Error("All fields are required");
-          }
+          } 
 
           const hospital = await prisma.hospital.findUnique({
             where: { 
